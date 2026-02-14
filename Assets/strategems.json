@@ -1,0 +1,490 @@
+{
+  "strategems": [
+
+    {
+      "Name": "Reinforce",
+      "code": "wsadw",
+      "difficulty": 0
+    },
+    {
+      "Name": "SoS Beacon",
+      "code": "wsad",
+      "difficulty": 0
+    },
+    {
+      "Name": "Resupply",
+      "code": "sswd",
+      "difficulty": 0
+    },
+    {
+      "Name": "Eagle Rearm",
+      "code": "wwasd",
+      "difficulty": 1
+    },
+    {
+      "Name": "Hellbomb",
+      "code": "swaswsdw",
+      "difficulty": 2
+    },
+    {
+      "Name": "Upload Data",
+      "code": "adwww",
+      "difficulty": 1
+    },
+    {
+      "Name": "Seismic Probe",
+      "code": "wwwad",
+      "difficulty": 1
+    },
+    {
+      "Name": "E-GL-21 Grenadier Battlement",
+      "code": "sdsad",
+      "difficulty": 1
+
+    },
+
+    {
+      "Name": "AX-LAS-5 Guard Dog Rover",
+      "code": "swawdd",
+      "difficulty": 1
+    },
+
+
+    {
+      "Name": "MG-43 Machine Gun",
+      "code": "saswd",
+      "difficulty": 1
+    },
+    {
+      "Name": "APW-1 Anti-Materiel Rifle",
+      "code": "sadws",
+      "difficulty": 1
+    },
+    {
+      "Name": "M-105 Stalwart",
+      "code": "saswwa",
+      "difficulty": 1
+    },
+    {
+      "Name": "EAT-17 Expendable Anti-Tank",
+      "code": "sswad",
+      "difficulty": 0
+    },
+    {
+      "Name": "GR-8 Recoilless Rifle",
+      "code": "saswd",
+      "difficulty": 1
+    },
+    {
+      "Name": "FLAM-40 Flamethrower",
+      "code": "saswd",
+      "difficulty": 1
+    },
+    {
+      "Name": "AC-8 Autocannon",
+      "code": "saswwd",
+      "difficulty": 1
+    },
+    {
+      "Name": "MG-206 Heavy Machine Gun",
+      "code": "sawss",
+      "difficulty": 1
+    },
+    {
+      "Name": "RL-77 Airburst Rocket Launcher",
+      "code": "swwad",
+      "difficulty": 1
+    },
+    {
+      "Name": "MLS-4X Commando",
+      "code": "swawd",
+      "difficulty": 0
+    },
+    {
+      "Name": "RS-422 Railgun",
+      "code": "sdaswa",
+      "difficulty": 1
+    },
+    {
+      "Name": "FAF-14 Spear",
+      "code": "sswss",
+      "difficulty": 1
+    },
+    {
+      "Name": "StA-X3 W.A.S.P. Launcher",
+      "code": "sswadw",
+      "difficulty": 1
+    },
+
+
+    {
+      "Name": "Orbital Gatling Barrage",
+      "code": "dswaa",
+      "difficulty": 0
+    },
+    {
+      "Name": "Orbital Airburst Strike",
+      "code": "ddd",
+      "difficulty": 0
+    },
+    {
+      "Name": "Orbital 120mm HE Barrage",
+      "code": "ddswds",
+      "difficulty": 1
+    },
+    {
+      "Name": "Orbital 380mm HE Barrage",
+      "code": "dswwssaa",
+      "difficulty": 2
+    },
+    {
+      "Name": "Orbital Walking Barrage",
+      "code": "dsdsds",
+      "difficulty": 1
+    },
+    {
+      "Name": "Orbital Laser",
+      "code": "dswds",
+      "difficulty": 1
+    },
+    {
+      "Name": "Orbital Napalm Barrage",
+      "code": "dswwssd",
+      "difficulty": 2
+    },
+    {
+      "Name": "Orbital Railcannon Strike",
+      "code": "dwssd",
+      "difficulty": 1
+    },
+    {
+      "Name": "Orbital Precision Strike",
+      "code": "ddw",
+      "difficulty": 0
+    },
+    {
+      "Name": "Orbital Gas Strike",
+      "code": "ssdsw",
+      "difficulty": 1
+    },
+    {
+      "Name": "Orbital EMS Strike",
+      "code": "ddas",
+      "difficulty": 0
+    },
+    {
+      "Name": "Orbital Smoke Strike",
+      "code": "ddsw",
+      "difficulty": 0
+    },
+
+
+    {
+      "Name": "Eagle Strafing Run",
+      "code": "ddd",
+      "difficulty": 0
+    },
+    {
+      "Name": "Eagle Airstrike",
+      "code": "dswd",
+      "difficulty": 0
+    },
+    {
+      "Name": "Eagle Cluster Bomb",
+      "code": "dswwd",
+      "difficulty": 1
+    },
+    {
+      "Name": "Eagle Napalm Airstrike",
+      "code": "dsws",
+      "difficulty": 0
+    },
+    {
+      "Name": "Eagle Smoke Strike",
+      "code": "dsww",
+      "difficulty": 0
+    },
+    {
+      "Name": "Eagle 110mm Rocket Pods",
+      "code": "dwaw",
+      "difficulty": 0
+    },
+    {
+      "Name": "Eagle 500kg Bomb",
+      "code": "dwssss",
+      "difficulty": 2
+    },
+    {
+      "Name": "LIFT-850 Jump Pack",
+      "code": "swwsw",
+      "difficulty": 1
+    },
+
+
+    {
+      "Name": "E-MG-101 HMG Emplacement",
+      "code": "swadda",
+      "difficulty": 1
+    },
+    {
+      "Name": "FX-12 Shield Generator Relay",
+      "code": "ssadad",
+      "difficulty": 1
+    },
+    {
+      "Name": "A-ARC-3 Tesla Tower",
+      "code": "swdwad",
+      "difficulty": 1
+    },
+
+
+    {
+      "Name": "MD-6 Anti-Personnel Minefield",
+      "code": "sawd",
+      "difficulty": 0
+    },
+    {
+      "Name": "B-1 Supply Pack",
+      "code": "swsswd",
+      "difficulty": 1
+    },
+    {
+      "Name": "GL-21 Grenade Launcher",
+      "code": "sawas",
+      "difficulty": 1
+    },
+    {
+      "Name": "LAS-98 Laser Cannon",
+      "code": "saswa",
+      "difficulty": 1
+    },
+    {
+      "Name": "MD-I4 Incendiary Mines",
+      "code": "saas",
+      "difficulty": 0
+    },
+    {
+      "Name": "AX/LAS-5 Guard Dog Rover",
+      "code": "swawdd",
+      "difficulty": 1
+    },
+    {
+      "Name": "SH-20 Ballistic Shield Backpack",
+      "code": "swaswd",
+      "difficulty": 1
+    },
+    {
+      "Name": "ARC-3 Arc Thrower",
+      "code": "sdswaa",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "MD-17 Anti-Tank Mines",
+      "code": "saww",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "LAS-99 Quasar Cannon",
+      "code": "sswad",
+      "difficulty": 1
+    },
+    {
+      "Name": "SH-32 Shield Generator Pack",
+      "code": "swadad",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "MD-8 Gas Mines",
+      "code": "saad",
+      "difficulty": 1
+
+    },
+
+
+    {
+      "Name": "A-MG-43 Machine Gun Sentry",
+      "code": "swddw",
+      "difficulty": 1
+    },
+    {
+      "Name": "A-G-16 Gatling Sentry",
+      "code": "swda",
+      "difficulty": 0
+    },
+    {
+      "Name": "A-M-12 Mortar Sentry",
+      "code": "swdds",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "AX-AR-23 Guard Dog",
+      "code": "swawds",
+      "difficulty": 2
+    },
+    {
+      "Name": "AX/AR-23 Guard Dog",
+      "code": "swawds",
+      "difficulty": 1
+    },
+    {
+      "Name": "A-AC-8 Autocannon Sentry",
+      "code": "swdwad",
+      "difficulty": 1
+    },
+    {
+      "Name": "A-MLS-4X Rocket Sentry",
+      "code": "swdda",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "A-M-23 EMS Mortar Sentry",
+      "code": "swdsd",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "EXO-45 Patriot Exosuit",
+      "code": "asdwaw",
+      "difficulty": 1
+    },
+    {
+      "Name": "EXO-49 Emancipator Exosuit",
+      "code": "asdwad",
+      "difficulty": 1
+    },
+
+    {
+      "Name": "AX-TX-13 Guard Dog Dog Breath",
+      "code": "swawdw",
+      "difficulty": 2
+    },
+
+    {
+      "Name": "B-100 Portable Hellbomb",
+      "code": "sdwww",
+      "difficulty": 0
+    },
+
+    {
+      "Name": "LIFT-860 Hover Pack",
+      "code": "swwsad",
+      "difficulty": 2
+    },
+
+    {
+      "Name": "CQC-1 One True Flag",
+      "code": "saddw",
+      "difficulty": 0
+    },
+
+    {
+      "Name": "GL-52 De-Escalator",
+      "code": "sdwad",
+      "difficulty": 1
+    },
+    {
+      "Name": "AX-ARC-3 Guard Dog K-9",
+      "code": "swawda",
+      "difficulty": 1
+    },
+    {
+      "Name": "PLAS-45 Epoch",
+      "code": "sawad",
+      "difficulty": 1
+    },
+    {
+      "Name": "A-LAS-98 Laser Sentry",
+      "code": "swdswd",
+      "difficulty": 2
+    },
+    {
+      "Name": "S-11 Speargun",
+      "code": "sdsawd",
+      "difficulty": 2
+    },
+    {
+      "Name": "EAT-700 Expendable Napalm",
+      "code": "ssawa",
+      "difficulty": 1
+    },
+    {
+      "Name": "MS-11 Solo Silo",
+      "code": "swdss",
+      "difficulty": 1
+    },
+    {
+      "Name": "M-1000 Maxigun",
+      "code": "sadsww",
+      "difficulty": 1
+    },
+
+
+    {
+      "Name": "TX-41 Sterilizer",
+      "code": "saswd",
+      "difficulty": 1
+    },
+    {
+      "Name": "AX/TX-13 Guard Dog Dog Breath",
+      "code": "swawds",
+      "difficulty": 1
+    },
+    {
+      "Name": "SH-51 Directional Shield",
+      "code": "swadad",
+      "difficulty": 1
+    },
+    {
+      "Name": "E-AT-12 Anti-Tank Emplacement",
+      "code": "swadda",
+      "difficulty": 1
+    },
+    {
+      "Name": "A-FLAM-40 Flame Sentry",
+      "code": "swdsw",
+      "difficulty": 1
+    },
+    {
+      "Name": "LIFT-182 Warp Pack",
+      "code": "swwsw",
+      "difficulty": 1
+
+    },
+    {
+      "Name": "CQC-9 Defoliation Tool",
+      "code": "sadds",
+      "difficulty": 1
+    },
+    {
+      "Name": "AX-FLAM-75 Guard Dog Hot Dog",
+      "code": "swawaa",
+      "difficulty": 1
+    },
+    {
+      "Name": "B-MD C4 Pack",
+      "code": "sdwwdw",
+      "difficulty": 1
+    },
+    {
+      "Name": "CQC-20 Breaching Hammer",
+      "code": "sadaw",
+      "difficulty": 1
+    },
+    {
+      "Name": "EAT-411 Leveller",
+      "code": "ssaws",
+      "difficulty": 1
+    },
+    {
+      "Name": "GL-28 Belt-Fed Grenade Launcher",
+      "code": "sawaww",
+      "difficulty": 1
+    }
+   
+  ]
+}

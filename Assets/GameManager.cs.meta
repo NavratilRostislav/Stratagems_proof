@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: ef441687729f362478feffe9a2e2fdab
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - jsonFile: {fileID: 4900000, guid: c6fb7580305ac35469cc7ed3e97ecf4f, type: 3}
+  - instructionsText: {instanceID: 0}
+  - topBarText: {instanceID: 0}
+  - mainMenuPanel: {instanceID: 0}
+  - endScreen: {instanceID: 0}
+  - finalStatsText: {instanceID: 0}
+  - restartButton: {instanceID: 0}
+  - strategemCountSlider: {instanceID: 0}
+  - sliderValueText: {instanceID: 0}
+  - easyCountDisplay: {instanceID: 0}
+  - mediumCountDisplay: {instanceID: 0}
+  - hardCountDisplay: {instanceID: 0}
+  - scoreText: {instanceID: 0}
+  - timerText: {instanceID: 0}
+  - timerSlider: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  - clickSound: {instanceID: 0}
+  - successSound: {instanceID: 0}
+  - failSound: {instanceID: 0}
+  - countdownText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
