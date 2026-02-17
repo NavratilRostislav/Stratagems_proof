@@ -58,7 +58,11 @@ public class GameManager : MonoBehaviour
     public TextMeshProUGUI easyCountDisplay;
     public TextMeshProUGUI mediumCountDisplay;
     public TextMeshProUGUI hardCountDisplay;
-   
+
+    [Header("GameObject")]
+    public GameObject PFB_LimitSliderWrapp;
+    public GameObject BlitzTimerWrapper;
+    public GameObject PFB_GameMannagerWrappe;
 
     [Header("Blitz UI")]
     public TextMeshProUGUI scoreText;
@@ -150,12 +154,20 @@ public class GameManager : MonoBehaviour
     {
         currentMode = Gamemode.Practice; 
         HighlightButton(btnPractice, ref lastModeBtn);
+        topBarText.gameObject.SetActive(true);
+        PFB_LimitSliderWrapp.gameObject.SetActive(true);
+        BlitzTimerWrapper.gameObject.SetActive(false);
+        scoreText.gameObject.SetActive(false);
         if (strategemCountSlider != null) strategemCountSlider.interactable = true;
         Debug.Log("Mód nastaven na: Practice"); 
     }
     public void NastavBlitz() 
     { currentMode = Gamemode.Blitz;
       HighlightButton(btnBlitz, ref lastModeBtn);
+        PFB_LimitSliderWrapp.gameObject.SetActive(false);
+        BlitzTimerWrapper.gameObject.SetActive(true);
+        topBarText.gameObject.SetActive(false);
+        scoreText.gameObject.SetActive(true);
         if (strategemCountSlider != null) strategemCountSlider.interactable = false;
         Debug.Log("Mód nastaven na: Blitz"); 
     }
@@ -163,6 +175,10 @@ public class GameManager : MonoBehaviour
     {
         currentMode = Gamemode.Memory;
         HighlightButton(btnMemory, ref lastModeBtn);
+        topBarText.gameObject.SetActive(true);
+        PFB_LimitSliderWrapp.gameObject.SetActive(true);
+        BlitzTimerWrapper.gameObject.SetActive(false);
+        scoreText.gameObject.SetActive(false);
         if (strategemCountSlider != null) strategemCountSlider.interactable = true;
         Debug.Log("Mód nastaven na: Memory");
     }
@@ -206,6 +222,7 @@ public class GameManager : MonoBehaviour
         {
             Debug.LogError("HRA NESTARTUJE: Aktivní seznam je prázdný! Zkontroluj JSON nebo index obtížnosti.");
         }
+        PFB_GameMannagerWrappe.gameObject.SetActive(false);
     }
 
     public void ExitGame()
@@ -221,20 +238,47 @@ public class GameManager : MonoBehaviour
     {
         if (strategemCountSlider != null) strategemCountSlider.gameObject.SetActive(true);
         ResetUIPanelu();
+        ClearGameUI();
         if (scoreText != null) scoreText.text = "Skóre: 0";
         if (timerText != null) timerText.text = "Èas: 60s";
         if (restartButton != null) restartButton.SetActive(false);
         if (topBarText != null) topBarText.text = "Strategems: 0/ " + maxStrategems;
+        PFB_GameMannagerWrappe.gameObject.SetActive(true);
     }
     public void BackToMenu() 
     {
-        StopAllCoroutines();
-        isRunning =false;
+        ClearGameUI();
+        RestartToMenu();
 
         if (mainMenuPanel != null) mainMenuPanel.SetActive(true);
         if (instructionsText != null) instructionsText.text = "";
         if (endScreen != null) endScreen.SetActive(false);
-    } 
+        if (BlitzTimerWrapper != null) BlitzTimerWrapper.gameObject.SetActive(false);
+        PFB_GameMannagerWrappe.gameObject.SetActive(true);
+    }
+
+    // cistici sekvence pro BackToMenu/Restart
+    void ClearGameUI()
+    {
+        StopAllCoroutines();
+        isRunning=false;
+
+        if (strategemIconDisplay != null) 
+        {
+            strategemIconDisplay.gameObject.SetActive(false);
+        }
+
+        if (BlitzTimerWrapper != null)
+        {
+            BlitzTimerWrapper.SetActive(false);
+        }
+        if (timerSlider != null) 
+        {
+            timerSlider.value = 0;
+        }
+    }
+
+
     #endregion
 
     #region 4. HERNÍ UPDATE & VSTUPY
@@ -426,7 +470,25 @@ public class GameManager : MonoBehaviour
 
     public void UpdateActiveList()
     {
-        activeList = (currentDifficulty == Difficulty.Easy) ? easyList : (currentDifficulty == Difficulty.Medium) ? mediumList : hardList;
+        if (currentDifficulty == Difficulty.Easy)
+        {
+            activeList = easyList;
+            currentDifficultyName = "EASY";
+        }
+        else if (currentDifficulty == Difficulty.Medium)
+        {
+            activeList = mediumList;
+            {
+                currentDifficultyName = "Medium";
+            }
+        }
+        else 
+        {
+            activeList = hardList;
+            currentDifficultyName = "Hard";
+        }
+
+        
     }
 
     void HidenArrows() { if (currentMode == Gamemode.Memory) UpdateVisuals(currentStrategemName, false); }
